@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.admin{
+    font-size: 16px;
+    color: #555;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+body{
+    background-color: #f4f6f8;
+}
+
+header{
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav{
+    background-color: #0f5fb3;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    text-decoration: underline;
+}
+
+section{
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero{
+    position: relative;
+    text-align: center;
+}
+
+.hero img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hero-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.about-img{
+    width: 200px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+.gallery{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery img{
+    width: 250px;
+    border-radius: 10px;
+}
+
+section h2{
+    color: #1e90ff;
+    margin-bottom: 10px;
+}
+
+ul{
+    margin-left: 20px;
+}
+
+ul li{
+    margin: 8px 0;
+}
+.teachers-box{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.teacher{
+    background: #eaf3ff;
+    padding: 20px;
+    width: 220px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.teacher h3{
+    color: #1e90ff;
+    margin-bottom: 5px;
+}
+
+.teacher p{
+    font-weight: bold;
+}
+
+
+footer{
+    background-color: #1e90ff;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.admin-box{
+    text-align: center;
+    padding: 20px;
+}
+
+.admin-box img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1e90ff;
+    margin-bottom: 10px;
+}
+
+.admin-box h3{
+    color: #1e90ff;
+    margin-bottom: 5px;
+}
+
+.admin-box p{
+    font-weight: bold;
+    color: #333;
+}
